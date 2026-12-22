@@ -1,0 +1,14 @@
+# výstupy programu
+results/
+
+# virtuální prostředí
+.venv/
+venv/
+
+# Python
+__pycache__/
+*.pyc
+
+# editory
+.idea/
+.vscode/
