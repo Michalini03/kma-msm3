@@ -3,6 +3,8 @@
 Autoři: (doplň)
 Datum:  22. 12. 2026
 """
+import matplotlib.pyplot as plt
+
 from src.konfigurace import SLOZKA_VYSTUPU
 
 
